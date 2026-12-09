@@ -3,13 +3,13 @@
 # Mira Homebrew Cask template.
 #
 # The CI job `homebrew-tap` in .github/workflows/pipeline.yml reads this file,
-# substitutes 1.2.18 and 4e083a100b3b44418d484e96467be9dbde42943b2340a7dde1d0d3d9415fd492, and pushes the rendered result to
+# substitutes 1.2.18 and 6130da4c537c2f89ffd6bcb6091f569132b05018e6a183961d1101e4a82fbc5f, and pushes the rendered result to
 # hello-yunshu/homebrew-mira at Casks/mira.rb. Do not edit those two tokens by
 # hand; the rest of the cask body can be adjusted here and will propagate on
 # the next release.
 cask "mira" do
   version "1.2.18"
-  sha256 "4e083a100b3b44418d484e96467be9dbde42943b2340a7dde1d0d3d9415fd492"
+  sha256 "6130da4c537c2f89ffd6bcb6091f569132b05018e6a183961d1101e4a82fbc5f"
 
   url "https://github.com/hello-yunshu/mira-mouse/releases/download/app/v#{version}/Mira_macOS_#{version}_aarch64.dmg"
   name "Mira"
