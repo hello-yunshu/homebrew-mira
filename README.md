@@ -6,6 +6,7 @@ Homebrew tap for [Mira](https://github.com/hello-yunshu/mira-mouse) — a plugin
 
 ```bash
 brew tap hello-yunshu/mira
+brew trust hello-yunshu/mira
 brew install --cask mira
 ```
 
